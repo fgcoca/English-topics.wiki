@@ -14,10 +14,10 @@ Se trata de un verbo irregular y lo primero que vamos a hacer es ver como se con
 | Pronoun | Present | Pronombre | Present |
 | ---------- | ---------- | ---------- | ---------- |
 | I   | am   | Yo   | soy/estoy   |
-| You   | are   | Tu   | eres/estas   |
+| You   | are   | Tu/usted   | eres/estas   |
 | He   | is   | El   | es/está   |
 | She   | is   | Ella   | es/está   |
 | It   | is   | Ello   | es/está   |
 | We   | are   | Nosotros   | somos/estamos   |
-| You   | are   | Vosotros   | sois/estais   |
+| You   | are   | Vosotros/ustedes   | sois/estais   |
 | They   | ere   | Ellos   | son/están   |
